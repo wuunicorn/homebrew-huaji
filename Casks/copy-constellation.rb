@@ -14,7 +14,7 @@ cask "copy-constellation" do
     strategy :github_releases
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "复制星盘桌面版.app"
 end
